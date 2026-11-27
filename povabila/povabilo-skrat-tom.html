@@ -36,11 +36,15 @@ body {
 .art { position: relative; }
 .tom { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; }
 .letter {
-  padding: 9mm 7mm 4mm 2mm; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.3mm; min-width: 0;
+  padding: 8.5mm 7mm 3.5mm 2mm; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.3mm; min-width: 0;
 }
+.title { margin: 0 0 0.6mm; font-family: var(--caps); font-weight: 800; font-size: 13pt; letter-spacing: .1em; text-transform: uppercase; color: var(--green); line-height: 1; }
+.title .tstar { color: var(--gold); font-size: 10pt; vertical-align: 1.5pt; }
 .fill { display: flex; align-items: flex-end; gap: 2mm; font-size: 10pt; font-weight: 600; white-space: nowrap; width: 100%; }
+.greet { width: auto; justify-content: center; font-size: 10.5pt; margin-top: 0.6mm; }
+.greet .line { flex: none; width: 52mm; }
 .fill .line { flex: 1; min-width: 0; border-bottom: 0.3mm solid #a99886; height: 6mm; }
-h2 { margin: 0.5mm 0 0; font-family: var(--script); font-weight: 700; font-size: 27pt; line-height: 1; color: var(--red); }
+h2 { margin: 0; font-family: var(--script); font-weight: 700; font-size: 27pt; line-height: 1; color: var(--red); }
 .body { margin: 0; font-size: 9pt; line-height: 1.42; color: #4b3f38; max-width: 60ch; }
 .cta { margin: 0.6mm 0 0; font-family: var(--caps); font-weight: 800; font-size: 12pt; letter-spacing: .04em; text-transform: uppercase; color: var(--green); line-height: 1.1; }
 .when { margin: 0.8mm 0 0; font-family: var(--caps); font-weight: 700; font-size: 11pt; color: var(--red); letter-spacing: .03em; line-height: 1.1; }
@@ -58,6 +62,7 @@ h2 { margin: 0.5mm 0 0; font-family: var(--script); font-weight: 700; font-size:
   .letter { padding: 8px 18px 18px; gap: 8px; }
   .fill, .body { font-size: 15px; }
   h2 { font-size: 38px; }
+  .title { font-size: 18px; }
   .cta { font-size: 18px; } .when { font-size: 17px; } .place { font-size: 15px; }
   .logo { width: 40px; }
 }
@@ -113,7 +118,8 @@ h2 { margin: 0.5mm 0 0; font-family: var(--script); font-weight: 700; font-size:
 <circle cx="136" cy="61" r="7" fill="#e5b13d"/>
 </svg></div>
   <div class="letter">
-    <div class="fill">Draga/dragi <span class="line"></span>,</div>
+    <p class="title"><span class="tstar">✶</span> Miklavžev koncert 2026 <span class="tstar">✶</span></p>
+    <div class="fill greet">Draga/dragi <span class="line"></span>,</div>
     <h2>Škrat Tom je zaspal …</h2>
     <p class="body">… in pot, po kateri Miklavž vsako leto pripelje darila, se je izgubila. Da jo najde, mora mimo Gospe Zime, skozi strašne dvorane Gorskega kralja in po čarobnih glasbenih stopnicah. Na poti mu bomo z glasbo pomagali učenci Glasbene hiše&nbsp;Čonce.</p>
     <p class="cta">Pridi z nami na to pot!</p>
@@ -161,7 +167,8 @@ h2 { margin: 0.5mm 0 0; font-family: var(--script); font-weight: 700; font-size:
 <circle cx="136" cy="61" r="7" fill="#e5b13d"/>
 </svg></div>
   <div class="letter">
-    <div class="fill">Draga/dragi <span class="line"></span>,</div>
+    <p class="title"><span class="tstar">✶</span> Miklavžev koncert 2026 <span class="tstar">✶</span></p>
+    <div class="fill greet">Draga/dragi <span class="line"></span>,</div>
     <h2>Škrat Tom je zaspal …</h2>
     <p class="body">… in pot, po kateri Miklavž vsako leto pripelje darila, se je izgubila. Da jo najde, mora mimo Gospe Zime, skozi strašne dvorane Gorskega kralja in po čarobnih glasbenih stopnicah. Na poti mu bomo z glasbo pomagali učenci Glasbene hiše&nbsp;Čonce.</p>
     <p class="cta">Pridi z nami na to pot!</p>
@@ -209,7 +216,8 @@ h2 { margin: 0.5mm 0 0; font-family: var(--script); font-weight: 700; font-size:
 <circle cx="136" cy="61" r="7" fill="#e5b13d"/>
 </svg></div>
   <div class="letter">
-    <div class="fill">Draga/dragi <span class="line"></span>,</div>
+    <p class="title"><span class="tstar">✶</span> Miklavžev koncert 2026 <span class="tstar">✶</span></p>
+    <div class="fill greet">Draga/dragi <span class="line"></span>,</div>
     <h2>Škrat Tom je zaspal …</h2>
     <p class="body">… in pot, po kateri Miklavž vsako leto pripelje darila, se je izgubila. Da jo najde, mora mimo Gospe Zime, skozi strašne dvorane Gorskega kralja in po čarobnih glasbenih stopnicah. Na poti mu bomo z glasbo pomagali učenci Glasbene hiše&nbsp;Čonce.</p>
     <p class="cta">Pridi z nami na to pot!</p>
