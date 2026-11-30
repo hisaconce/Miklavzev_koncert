@@ -60,10 +60,11 @@ body {
 .postmark { position: absolute; right: 13mm; top: 5mm; width: 40mm; height: auto; }
 .lines { margin-top: auto; display: flex; flex-direction: column; }
 .ln {
-  margin: 0; height: 7.7mm; display: flex; align-items: flex-end; justify-content: center; white-space: nowrap;
+  margin: 0; height: 7.7mm; display: flex; align-items: flex-end; justify-content: flex-start; padding-left: 9mm; white-space: nowrap;
   border-bottom: 0.25mm solid #c2bfb8; padding-bottom: .6mm;
   font-family: var(--hand); font-weight: 600; font-size: 13.8pt; line-height: 1; color: #1a1a1a;
 }
+.ln.greet { padding-left: 1mm; }
 .ln.where { color: #9b2c2c; font-weight: 700; }
 .ln .blank { display: inline-block; width: 26mm; }
 
@@ -77,7 +78,8 @@ body {
   .stamp { width: 72px; } .postmark { width: 150px; right: 30px; top: 22px; }
   .title { font-size: 34px; } .caption { margin: 0; text-align: center; font-family: var(--serif); font-style: italic; font-weight: 700; color: var(--navy); opacity: .75; font-size: 9.5pt; }
   .ln { height: 38px; font-size: 24px; white-space: normal; }
-  .ln.where { color: #9b2c2c; font-weight: 700; }
+  .ln.greet { padding-left: 1mm; }
+.ln.where { color: #9b2c2c; font-weight: 700; }
 .ln .blank { width: 90px; }
 }
 @page { size: A4 landscape; margin: 0; }
@@ -151,7 +153,6 @@ body {
 <g font-family="Caveat, cursive" font-weight="700" fill="#24406e" opacity=".85"><text x="114" y="80" font-size="9">z</text><text x="121" y="71" font-size="12">z</text><text x="129" y="61" font-size="15">Z</text></g>
 </svg>
 <div class="elf" role="img" aria-label="Škrat Tom spi na blazini"></div></div>
-    <p class="caption">Pridi z nami na to pot!</p>
   </section>
   <div class="divider"></div>
   <section class="back">
@@ -173,13 +174,13 @@ body {
 <g fill="#f7f4ee"><circle cx="0.00" cy="0" r=".75"/><circle cx="0.00" cy="26" r=".75"/><circle cx="2.20" cy="0" r=".75"/><circle cx="2.20" cy="26" r=".75"/><circle cx="4.40" cy="0" r=".75"/><circle cx="4.40" cy="26" r=".75"/><circle cx="6.60" cy="0" r=".75"/><circle cx="6.60" cy="26" r=".75"/><circle cx="8.80" cy="0" r=".75"/><circle cx="8.80" cy="26" r=".75"/><circle cx="11.00" cy="0" r=".75"/><circle cx="11.00" cy="26" r=".75"/><circle cx="13.20" cy="0" r=".75"/><circle cx="13.20" cy="26" r=".75"/><circle cx="15.40" cy="0" r=".75"/><circle cx="15.40" cy="26" r=".75"/><circle cx="17.60" cy="0" r=".75"/><circle cx="17.60" cy="26" r=".75"/><circle cx="19.80" cy="0" r=".75"/><circle cx="19.80" cy="26" r=".75"/><circle cx="22.00" cy="0" r=".75"/><circle cx="22.00" cy="26" r=".75"/><circle cx="0" cy="0.00" r=".75"/><circle cx="22" cy="0.00" r=".75"/><circle cx="0" cy="2.20" r=".75"/><circle cx="22" cy="2.20" r=".75"/><circle cx="0" cy="4.40" r=".75"/><circle cx="22" cy="4.40" r=".75"/><circle cx="0" cy="6.60" r=".75"/><circle cx="22" cy="6.60" r=".75"/><circle cx="0" cy="8.80" r=".75"/><circle cx="22" cy="8.80" r=".75"/><circle cx="0" cy="11.00" r=".75"/><circle cx="22" cy="11.00" r=".75"/><circle cx="0" cy="13.20" r=".75"/><circle cx="22" cy="13.20" r=".75"/><circle cx="0" cy="15.40" r=".75"/><circle cx="22" cy="15.40" r=".75"/><circle cx="0" cy="17.60" r=".75"/><circle cx="22" cy="17.60" r=".75"/><circle cx="0" cy="19.80" r=".75"/><circle cx="22" cy="19.80" r=".75"/><circle cx="0" cy="22.00" r=".75"/><circle cx="22" cy="22.00" r=".75"/><circle cx="0" cy="24.20" r=".75"/><circle cx="22" cy="24.20" r=".75"/></g>
 </svg></div>
     <div class="lines">
-      <p class="ln">Draga/dragi <span class="blank"></span>,</p>
-      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal med delom,</p>
-      <p class="ln">zato je Miklavžev večer v nevarnosti.</p>
-      <p class="ln">Z glasbo mu ga bomo pomagali rešiti.</p>
-      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00</p>
-      <p class="ln where">v veliki dvorani Antonovega doma</p>
-      <p class="ln">Vabi te <span class="blank"></span></p>
+      <p class="ln greet">Draga/dragi <span class="blank"></span>,</p>
+      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal</p>
+      <p class="ln">med delom, zato je Miklavžev večer</p>
+      <p class="ln">v nevarnosti. Z glasbo ga bomo rešili!</p>
+      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00,</p>
+      <p class="ln where">v veliki dvorani Antonovega doma.</p>
+      <p class="ln greet">Vabi te <span class="blank"></span></p>
     </div>
   </section>
 </div></article>
@@ -241,7 +242,6 @@ body {
 <g font-family="Caveat, cursive" font-weight="700" fill="#24406e" opacity=".85"><text x="114" y="80" font-size="9">z</text><text x="121" y="71" font-size="12">z</text><text x="129" y="61" font-size="15">Z</text></g>
 </svg>
 <div class="elf" role="img" aria-label="Škrat Tom spi na blazini"></div></div>
-    <p class="caption">Pridi z nami na to pot!</p>
   </section>
   <div class="divider"></div>
   <section class="back">
@@ -263,13 +263,13 @@ body {
 <g fill="#f7f4ee"><circle cx="0.00" cy="0" r=".75"/><circle cx="0.00" cy="26" r=".75"/><circle cx="2.20" cy="0" r=".75"/><circle cx="2.20" cy="26" r=".75"/><circle cx="4.40" cy="0" r=".75"/><circle cx="4.40" cy="26" r=".75"/><circle cx="6.60" cy="0" r=".75"/><circle cx="6.60" cy="26" r=".75"/><circle cx="8.80" cy="0" r=".75"/><circle cx="8.80" cy="26" r=".75"/><circle cx="11.00" cy="0" r=".75"/><circle cx="11.00" cy="26" r=".75"/><circle cx="13.20" cy="0" r=".75"/><circle cx="13.20" cy="26" r=".75"/><circle cx="15.40" cy="0" r=".75"/><circle cx="15.40" cy="26" r=".75"/><circle cx="17.60" cy="0" r=".75"/><circle cx="17.60" cy="26" r=".75"/><circle cx="19.80" cy="0" r=".75"/><circle cx="19.80" cy="26" r=".75"/><circle cx="22.00" cy="0" r=".75"/><circle cx="22.00" cy="26" r=".75"/><circle cx="0" cy="0.00" r=".75"/><circle cx="22" cy="0.00" r=".75"/><circle cx="0" cy="2.20" r=".75"/><circle cx="22" cy="2.20" r=".75"/><circle cx="0" cy="4.40" r=".75"/><circle cx="22" cy="4.40" r=".75"/><circle cx="0" cy="6.60" r=".75"/><circle cx="22" cy="6.60" r=".75"/><circle cx="0" cy="8.80" r=".75"/><circle cx="22" cy="8.80" r=".75"/><circle cx="0" cy="11.00" r=".75"/><circle cx="22" cy="11.00" r=".75"/><circle cx="0" cy="13.20" r=".75"/><circle cx="22" cy="13.20" r=".75"/><circle cx="0" cy="15.40" r=".75"/><circle cx="22" cy="15.40" r=".75"/><circle cx="0" cy="17.60" r=".75"/><circle cx="22" cy="17.60" r=".75"/><circle cx="0" cy="19.80" r=".75"/><circle cx="22" cy="19.80" r=".75"/><circle cx="0" cy="22.00" r=".75"/><circle cx="22" cy="22.00" r=".75"/><circle cx="0" cy="24.20" r=".75"/><circle cx="22" cy="24.20" r=".75"/></g>
 </svg></div>
     <div class="lines">
-      <p class="ln">Draga/dragi <span class="blank"></span>,</p>
-      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal med delom,</p>
-      <p class="ln">zato je Miklavžev večer v nevarnosti.</p>
-      <p class="ln">Z glasbo mu ga bomo pomagali rešiti.</p>
-      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00</p>
-      <p class="ln where">v veliki dvorani Antonovega doma</p>
-      <p class="ln">Vabi te <span class="blank"></span></p>
+      <p class="ln greet">Draga/dragi <span class="blank"></span>,</p>
+      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal</p>
+      <p class="ln">med delom, zato je Miklavžev večer</p>
+      <p class="ln">v nevarnosti. Z glasbo ga bomo rešili!</p>
+      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00,</p>
+      <p class="ln where">v veliki dvorani Antonovega doma.</p>
+      <p class="ln greet">Vabi te <span class="blank"></span></p>
     </div>
   </section>
 </div></article>
@@ -331,7 +331,6 @@ body {
 <g font-family="Caveat, cursive" font-weight="700" fill="#24406e" opacity=".85"><text x="114" y="80" font-size="9">z</text><text x="121" y="71" font-size="12">z</text><text x="129" y="61" font-size="15">Z</text></g>
 </svg>
 <div class="elf" role="img" aria-label="Škrat Tom spi na blazini"></div></div>
-    <p class="caption">Pridi z nami na to pot!</p>
   </section>
   <div class="divider"></div>
   <section class="back">
@@ -353,13 +352,13 @@ body {
 <g fill="#f7f4ee"><circle cx="0.00" cy="0" r=".75"/><circle cx="0.00" cy="26" r=".75"/><circle cx="2.20" cy="0" r=".75"/><circle cx="2.20" cy="26" r=".75"/><circle cx="4.40" cy="0" r=".75"/><circle cx="4.40" cy="26" r=".75"/><circle cx="6.60" cy="0" r=".75"/><circle cx="6.60" cy="26" r=".75"/><circle cx="8.80" cy="0" r=".75"/><circle cx="8.80" cy="26" r=".75"/><circle cx="11.00" cy="0" r=".75"/><circle cx="11.00" cy="26" r=".75"/><circle cx="13.20" cy="0" r=".75"/><circle cx="13.20" cy="26" r=".75"/><circle cx="15.40" cy="0" r=".75"/><circle cx="15.40" cy="26" r=".75"/><circle cx="17.60" cy="0" r=".75"/><circle cx="17.60" cy="26" r=".75"/><circle cx="19.80" cy="0" r=".75"/><circle cx="19.80" cy="26" r=".75"/><circle cx="22.00" cy="0" r=".75"/><circle cx="22.00" cy="26" r=".75"/><circle cx="0" cy="0.00" r=".75"/><circle cx="22" cy="0.00" r=".75"/><circle cx="0" cy="2.20" r=".75"/><circle cx="22" cy="2.20" r=".75"/><circle cx="0" cy="4.40" r=".75"/><circle cx="22" cy="4.40" r=".75"/><circle cx="0" cy="6.60" r=".75"/><circle cx="22" cy="6.60" r=".75"/><circle cx="0" cy="8.80" r=".75"/><circle cx="22" cy="8.80" r=".75"/><circle cx="0" cy="11.00" r=".75"/><circle cx="22" cy="11.00" r=".75"/><circle cx="0" cy="13.20" r=".75"/><circle cx="22" cy="13.20" r=".75"/><circle cx="0" cy="15.40" r=".75"/><circle cx="22" cy="15.40" r=".75"/><circle cx="0" cy="17.60" r=".75"/><circle cx="22" cy="17.60" r=".75"/><circle cx="0" cy="19.80" r=".75"/><circle cx="22" cy="19.80" r=".75"/><circle cx="0" cy="22.00" r=".75"/><circle cx="22" cy="22.00" r=".75"/><circle cx="0" cy="24.20" r=".75"/><circle cx="22" cy="24.20" r=".75"/></g>
 </svg></div>
     <div class="lines">
-      <p class="ln">Draga/dragi <span class="blank"></span>,</p>
-      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal med delom,</p>
-      <p class="ln">zato je Miklavžev večer v nevarnosti.</p>
-      <p class="ln">Z glasbo mu ga bomo pomagali rešiti.</p>
-      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00</p>
-      <p class="ln where">v veliki dvorani Antonovega doma</p>
-      <p class="ln">Vabi te <span class="blank"></span></p>
+      <p class="ln greet">Draga/dragi <span class="blank"></span>,</p>
+      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal</p>
+      <p class="ln">med delom, zato je Miklavžev večer</p>
+      <p class="ln">v nevarnosti. Z glasbo ga bomo rešili!</p>
+      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00,</p>
+      <p class="ln where">v veliki dvorani Antonovega doma.</p>
+      <p class="ln greet">Vabi te <span class="blank"></span></p>
     </div>
   </section>
 </div></article>
@@ -421,7 +420,6 @@ body {
 <g font-family="Caveat, cursive" font-weight="700" fill="#24406e" opacity=".85"><text x="114" y="80" font-size="9">z</text><text x="121" y="71" font-size="12">z</text><text x="129" y="61" font-size="15">Z</text></g>
 </svg>
 <div class="elf" role="img" aria-label="Škrat Tom spi na blazini"></div></div>
-    <p class="caption">Pridi z nami na to pot!</p>
   </section>
   <div class="divider"></div>
   <section class="back">
@@ -443,13 +441,13 @@ body {
 <g fill="#f7f4ee"><circle cx="0.00" cy="0" r=".75"/><circle cx="0.00" cy="26" r=".75"/><circle cx="2.20" cy="0" r=".75"/><circle cx="2.20" cy="26" r=".75"/><circle cx="4.40" cy="0" r=".75"/><circle cx="4.40" cy="26" r=".75"/><circle cx="6.60" cy="0" r=".75"/><circle cx="6.60" cy="26" r=".75"/><circle cx="8.80" cy="0" r=".75"/><circle cx="8.80" cy="26" r=".75"/><circle cx="11.00" cy="0" r=".75"/><circle cx="11.00" cy="26" r=".75"/><circle cx="13.20" cy="0" r=".75"/><circle cx="13.20" cy="26" r=".75"/><circle cx="15.40" cy="0" r=".75"/><circle cx="15.40" cy="26" r=".75"/><circle cx="17.60" cy="0" r=".75"/><circle cx="17.60" cy="26" r=".75"/><circle cx="19.80" cy="0" r=".75"/><circle cx="19.80" cy="26" r=".75"/><circle cx="22.00" cy="0" r=".75"/><circle cx="22.00" cy="26" r=".75"/><circle cx="0" cy="0.00" r=".75"/><circle cx="22" cy="0.00" r=".75"/><circle cx="0" cy="2.20" r=".75"/><circle cx="22" cy="2.20" r=".75"/><circle cx="0" cy="4.40" r=".75"/><circle cx="22" cy="4.40" r=".75"/><circle cx="0" cy="6.60" r=".75"/><circle cx="22" cy="6.60" r=".75"/><circle cx="0" cy="8.80" r=".75"/><circle cx="22" cy="8.80" r=".75"/><circle cx="0" cy="11.00" r=".75"/><circle cx="22" cy="11.00" r=".75"/><circle cx="0" cy="13.20" r=".75"/><circle cx="22" cy="13.20" r=".75"/><circle cx="0" cy="15.40" r=".75"/><circle cx="22" cy="15.40" r=".75"/><circle cx="0" cy="17.60" r=".75"/><circle cx="22" cy="17.60" r=".75"/><circle cx="0" cy="19.80" r=".75"/><circle cx="22" cy="19.80" r=".75"/><circle cx="0" cy="22.00" r=".75"/><circle cx="22" cy="22.00" r=".75"/><circle cx="0" cy="24.20" r=".75"/><circle cx="22" cy="24.20" r=".75"/></g>
 </svg></div>
     <div class="lines">
-      <p class="ln">Draga/dragi <span class="blank"></span>,</p>
-      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal med delom,</p>
-      <p class="ln">zato je Miklavžev večer v nevarnosti.</p>
-      <p class="ln">Z glasbo mu ga bomo pomagali rešiti.</p>
-      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00</p>
-      <p class="ln where">v veliki dvorani Antonovega doma</p>
-      <p class="ln">Vabi te <span class="blank"></span></p>
+      <p class="ln greet">Draga/dragi <span class="blank"></span>,</p>
+      <p class="ln">škrat Tom, gozdni čuvaj, je zaspal</p>
+      <p class="ln">med delom, zato je Miklavžev večer</p>
+      <p class="ln">v nevarnosti. Z glasbo ga bomo rešili!</p>
+      <p class="ln where">V četrtek, 10. 12. 2026, ob 18:00,</p>
+      <p class="ln where">v veliki dvorani Antonovega doma.</p>
+      <p class="ln greet">Vabi te <span class="blank"></span></p>
     </div>
   </section>
 </div></article>
