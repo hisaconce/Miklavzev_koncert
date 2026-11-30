@@ -98,10 +98,25 @@ body {
     <h1 class="title"><span>Miklavžev</span><span>koncert</span></h1>
     <div class="pic"><svg class="scene" viewBox="0 0 160 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
-<filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.35" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="7" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/><feComposite in="b" in2="ga" operator="in"/></filter>
+<filter id="wc" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="3" result="t"/>
+<feDisplacementMap in="SourceGraphic" in2="t" scale="6.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.9" result="b"/>
+<feGaussianBlur in="b" stdDeviation="2.4" result="bb"/>
+<feComposite in="b" in2="bb" operator="arithmetic" k2="1.5" k3="-0.5" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="9" result="n"/>
+<feColorMatrix in="n" type="saturate" values="0" result="ng"/>
+<feComponentTransfer in="ng" result="grain"><feFuncR type="linear" slope=".2" intercept=".85"/><feFuncG type="linear" slope=".2" intercept=".85"/><feFuncB type="linear" slope=".2" intercept=".85"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="21" result="w"/>
+<feColorMatrix in="w" type="saturate" values="0" result="wg"/>
+<feComponentTransfer in="wg" result="wash"><feFuncR type="linear" slope=".3" intercept=".8"/><feFuncG type="linear" slope=".3" intercept=".8"/><feFuncB type="linear" slope=".3" intercept=".8"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feBlend in="edge" in2="grain" mode="multiply" result="e1"/>
+<feBlend in="e1" in2="wash" mode="multiply" result="e2"/>
+<feComposite in="e2" in2="b" operator="in"/>
+</filter>
 <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter><radialGradient id="glow"><stop offset="0" stop-color="#ffe7a6" stop-opacity=".95"/><stop offset="1" stop-color="#ffe7a6" stop-opacity="0"/></radialGradient>
 </defs>
-<g filter="url(#wc)">
+<g filter="url(#wc)" opacity=".9">
 <path d="M-20 -20 H180 V152 H-20 Z" fill="#f1dcc4" opacity=".85"/>
 <path d="M8 0 V150 M40 0 V150 M72 0 V150 M104 0 V150 M136 0 V150 M168 0 V150" stroke="#e7c9aa" stroke-width="5" opacity=".55"/>
 <path d="M-6 16 Q5 24 16 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="5" cy="22.2" r="1.6" fill="#d6584e"/><path d="M16 16 Q27 24 38 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="27" cy="22.2" r="1.6" fill="#d6584e"/><path d="M38 16 Q49 24 60 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="49" cy="22.2" r="1.6" fill="#d6584e"/><path d="M60 16 Q71 24 82 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="71" cy="22.2" r="1.6" fill="#d6584e"/><path d="M82 16 Q93 24 104 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="93" cy="22.2" r="1.6" fill="#d6584e"/><path d="M104 16 Q115 24 126 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="115" cy="22.2" r="1.6" fill="#d6584e"/><path d="M126 16 Q137 24 148 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="137" cy="22.2" r="1.6" fill="#d6584e"/><path d="M148 16 Q159 24 170 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="159" cy="22.2" r="1.6" fill="#d6584e"/>
@@ -173,10 +188,25 @@ body {
     <h1 class="title"><span>Miklavžev</span><span>koncert</span></h1>
     <div class="pic"><svg class="scene" viewBox="0 0 160 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
-<filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.35" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="7" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/><feComposite in="b" in2="ga" operator="in"/></filter>
+<filter id="wc" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="3" result="t"/>
+<feDisplacementMap in="SourceGraphic" in2="t" scale="6.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.9" result="b"/>
+<feGaussianBlur in="b" stdDeviation="2.4" result="bb"/>
+<feComposite in="b" in2="bb" operator="arithmetic" k2="1.5" k3="-0.5" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="9" result="n"/>
+<feColorMatrix in="n" type="saturate" values="0" result="ng"/>
+<feComponentTransfer in="ng" result="grain"><feFuncR type="linear" slope=".2" intercept=".85"/><feFuncG type="linear" slope=".2" intercept=".85"/><feFuncB type="linear" slope=".2" intercept=".85"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="21" result="w"/>
+<feColorMatrix in="w" type="saturate" values="0" result="wg"/>
+<feComponentTransfer in="wg" result="wash"><feFuncR type="linear" slope=".3" intercept=".8"/><feFuncG type="linear" slope=".3" intercept=".8"/><feFuncB type="linear" slope=".3" intercept=".8"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feBlend in="edge" in2="grain" mode="multiply" result="e1"/>
+<feBlend in="e1" in2="wash" mode="multiply" result="e2"/>
+<feComposite in="e2" in2="b" operator="in"/>
+</filter>
 <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter><radialGradient id="glow"><stop offset="0" stop-color="#ffe7a6" stop-opacity=".95"/><stop offset="1" stop-color="#ffe7a6" stop-opacity="0"/></radialGradient>
 </defs>
-<g filter="url(#wc)">
+<g filter="url(#wc)" opacity=".9">
 <path d="M-20 -20 H180 V152 H-20 Z" fill="#f1dcc4" opacity=".85"/>
 <path d="M8 0 V150 M40 0 V150 M72 0 V150 M104 0 V150 M136 0 V150 M168 0 V150" stroke="#e7c9aa" stroke-width="5" opacity=".55"/>
 <path d="M-6 16 Q5 24 16 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="5" cy="22.2" r="1.6" fill="#d6584e"/><path d="M16 16 Q27 24 38 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="27" cy="22.2" r="1.6" fill="#d6584e"/><path d="M38 16 Q49 24 60 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="49" cy="22.2" r="1.6" fill="#d6584e"/><path d="M60 16 Q71 24 82 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="71" cy="22.2" r="1.6" fill="#d6584e"/><path d="M82 16 Q93 24 104 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="93" cy="22.2" r="1.6" fill="#d6584e"/><path d="M104 16 Q115 24 126 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="115" cy="22.2" r="1.6" fill="#d6584e"/><path d="M126 16 Q137 24 148 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="137" cy="22.2" r="1.6" fill="#d6584e"/><path d="M148 16 Q159 24 170 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="159" cy="22.2" r="1.6" fill="#d6584e"/>
@@ -248,10 +278,25 @@ body {
     <h1 class="title"><span>Miklavžev</span><span>koncert</span></h1>
     <div class="pic"><svg class="scene" viewBox="0 0 160 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
-<filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.35" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="7" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/><feComposite in="b" in2="ga" operator="in"/></filter>
+<filter id="wc" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="3" result="t"/>
+<feDisplacementMap in="SourceGraphic" in2="t" scale="6.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.9" result="b"/>
+<feGaussianBlur in="b" stdDeviation="2.4" result="bb"/>
+<feComposite in="b" in2="bb" operator="arithmetic" k2="1.5" k3="-0.5" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="9" result="n"/>
+<feColorMatrix in="n" type="saturate" values="0" result="ng"/>
+<feComponentTransfer in="ng" result="grain"><feFuncR type="linear" slope=".2" intercept=".85"/><feFuncG type="linear" slope=".2" intercept=".85"/><feFuncB type="linear" slope=".2" intercept=".85"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="21" result="w"/>
+<feColorMatrix in="w" type="saturate" values="0" result="wg"/>
+<feComponentTransfer in="wg" result="wash"><feFuncR type="linear" slope=".3" intercept=".8"/><feFuncG type="linear" slope=".3" intercept=".8"/><feFuncB type="linear" slope=".3" intercept=".8"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feBlend in="edge" in2="grain" mode="multiply" result="e1"/>
+<feBlend in="e1" in2="wash" mode="multiply" result="e2"/>
+<feComposite in="e2" in2="b" operator="in"/>
+</filter>
 <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter><radialGradient id="glow"><stop offset="0" stop-color="#ffe7a6" stop-opacity=".95"/><stop offset="1" stop-color="#ffe7a6" stop-opacity="0"/></radialGradient>
 </defs>
-<g filter="url(#wc)">
+<g filter="url(#wc)" opacity=".9">
 <path d="M-20 -20 H180 V152 H-20 Z" fill="#f1dcc4" opacity=".85"/>
 <path d="M8 0 V150 M40 0 V150 M72 0 V150 M104 0 V150 M136 0 V150 M168 0 V150" stroke="#e7c9aa" stroke-width="5" opacity=".55"/>
 <path d="M-6 16 Q5 24 16 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="5" cy="22.2" r="1.6" fill="#d6584e"/><path d="M16 16 Q27 24 38 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="27" cy="22.2" r="1.6" fill="#d6584e"/><path d="M38 16 Q49 24 60 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="49" cy="22.2" r="1.6" fill="#d6584e"/><path d="M60 16 Q71 24 82 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="71" cy="22.2" r="1.6" fill="#d6584e"/><path d="M82 16 Q93 24 104 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="93" cy="22.2" r="1.6" fill="#d6584e"/><path d="M104 16 Q115 24 126 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="115" cy="22.2" r="1.6" fill="#d6584e"/><path d="M126 16 Q137 24 148 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="137" cy="22.2" r="1.6" fill="#d6584e"/><path d="M148 16 Q159 24 170 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="159" cy="22.2" r="1.6" fill="#d6584e"/>
@@ -323,10 +368,25 @@ body {
     <h1 class="title"><span>Miklavžev</span><span>koncert</span></h1>
     <div class="pic"><svg class="scene" viewBox="0 0 160 196" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs>
-<filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3" result="d"/><feGaussianBlur in="d" stdDeviation="0.35" result="b"/><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="7" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/><feComposite in="b" in2="ga" operator="in"/></filter>
+<filter id="wc" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="3" result="t"/>
+<feDisplacementMap in="SourceGraphic" in2="t" scale="6.5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.9" result="b"/>
+<feGaussianBlur in="b" stdDeviation="2.4" result="bb"/>
+<feComposite in="b" in2="bb" operator="arithmetic" k2="1.5" k3="-0.5" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="9" result="n"/>
+<feColorMatrix in="n" type="saturate" values="0" result="ng"/>
+<feComponentTransfer in="ng" result="grain"><feFuncR type="linear" slope=".2" intercept=".85"/><feFuncG type="linear" slope=".2" intercept=".85"/><feFuncB type="linear" slope=".2" intercept=".85"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="21" result="w"/>
+<feColorMatrix in="w" type="saturate" values="0" result="wg"/>
+<feComponentTransfer in="wg" result="wash"><feFuncR type="linear" slope=".3" intercept=".8"/><feFuncG type="linear" slope=".3" intercept=".8"/><feFuncB type="linear" slope=".3" intercept=".8"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+<feBlend in="edge" in2="grain" mode="multiply" result="e1"/>
+<feBlend in="e1" in2="wash" mode="multiply" result="e2"/>
+<feComposite in="e2" in2="b" operator="in"/>
+</filter>
 <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter><radialGradient id="glow"><stop offset="0" stop-color="#ffe7a6" stop-opacity=".95"/><stop offset="1" stop-color="#ffe7a6" stop-opacity="0"/></radialGradient>
 </defs>
-<g filter="url(#wc)">
+<g filter="url(#wc)" opacity=".9">
 <path d="M-20 -20 H180 V152 H-20 Z" fill="#f1dcc4" opacity=".85"/>
 <path d="M8 0 V150 M40 0 V150 M72 0 V150 M104 0 V150 M136 0 V150 M168 0 V150" stroke="#e7c9aa" stroke-width="5" opacity=".55"/>
 <path d="M-6 16 Q5 24 16 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="5" cy="22.2" r="1.6" fill="#d6584e"/><path d="M16 16 Q27 24 38 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="27" cy="22.2" r="1.6" fill="#d6584e"/><path d="M38 16 Q49 24 60 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="49" cy="22.2" r="1.6" fill="#d6584e"/><path d="M60 16 Q71 24 82 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="71" cy="22.2" r="1.6" fill="#d6584e"/><path d="M82 16 Q93 24 104 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="93" cy="22.2" r="1.6" fill="#d6584e"/><path d="M104 16 Q115 24 126 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="115" cy="22.2" r="1.6" fill="#d6584e"/><path d="M126 16 Q137 24 148 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="137" cy="22.2" r="1.6" fill="#d6584e"/><path d="M148 16 Q159 24 170 16" stroke="#6f9a6a" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="159" cy="22.2" r="1.6" fill="#d6584e"/>
