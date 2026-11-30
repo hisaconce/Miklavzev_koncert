@@ -51,10 +51,9 @@ body {
 }
 .caption { margin: 0; text-align: center; font-family: var(--serif); font-style: italic; font-weight: 700; color: var(--navy); opacity: .75; font-size: 9.5pt; }
 .divider { position: relative; background: #aaa69d; margin: 22mm 0 2mm; }
-.divider::before {
-  content: ""; position: absolute; left: 50%; top: -2mm; width: 3.6mm; height: 3.6mm; transform: translate(-50%, -100%);
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 12 12'%3E%3Cg stroke='%23aaa69d' stroke-width='.9' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-5V5M-4.3-2.5 4.3 2.5M-4.3 2.5 4.3-2.5'/%3E%3Cpath d='M-1.2-4 0-2.8 1.2-4M-1.2 4 0 2.8 1.2 4M-4.1-.9-2.4-1.4-2.9-3M4.1.9 2.4 1.4 2.9 3M-4.1.9-2.4 1.4-2.9 3M4.1-.9 2.4-1.4 2.9-3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
-}
+.divider::before, .divider::after { content: ""; position: absolute; left: 50%; background-position: center; background-size: contain; background-repeat: no-repeat; }
+.divider::before { top: -2mm; width: 4.2mm; height: 4.2mm; transform: translate(-50%, -100%); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cg fill='%23aaa69d'%3E%3Cellipse cx='3' cy='11.2' rx='2.4' ry='1.8' transform='rotate(-20 3 11.2)'/%3E%3Cellipse cx='10.6' cy='9.6' rx='2.4' ry='1.8' transform='rotate(-20 10.6 9.6)'/%3E%3Cpath d='M4.7 11V2.6L12.3 1V9.4H11.3V2.4L5.7 3.6V11Z'/%3E%3Cpath d='M4.7 2.6 12.3 1V3L4.7 4.6Z'/%3E%3C/g%3E%3C/svg%3E"); }
+.divider::after { bottom: -1.6mm; width: 2.6mm; height: 3.4mm; transform: translate(-50%, 100%); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 14'%3E%3Cg fill='%23aaa69d'%3E%3Cellipse cx='3.4' cy='11.2' rx='2.4' ry='1.8' transform='rotate(-20 3.4 11.2)'/%3E%3Cpath d='M5 11V1H6V11Z'/%3E%3Cpath d='M6 1Q8.6 2.6 8.8 5.6Q7.8 3.8 6 3.4Z'/%3E%3C/g%3E%3C/svg%3E"); }
 .back { display: flex; flex-direction: column; min-width: 0; }
 .mail { position: relative; height: 27mm; }
 .stamp { position: absolute; right: 0; top: 0; width: 20mm; height: auto; }
