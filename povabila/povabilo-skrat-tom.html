@@ -52,8 +52,8 @@ body {
 .caption { margin: 0; text-align: center; font-family: var(--serif); font-style: italic; font-weight: 700; color: var(--navy); opacity: .75; font-size: 9.5pt; }
 .divider { position: relative; background: #aaa69d; margin: 22mm 0 2mm; }
 .divider::before {
-  content: "DOPISNICA"; position: absolute; left: 50%; top: -3mm; transform: translate(-50%, -100%) rotate(180deg);
-  writing-mode: vertical-rl; font-family: var(--display); font-weight: 700; font-size: 5.2pt; letter-spacing: .35em; color: #8f8a80; white-space: nowrap;
+  content: ""; position: absolute; left: 50%; top: -2mm; width: 3.6mm; height: 3.6mm; transform: translate(-50%, -100%);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 12 12'%3E%3Cg stroke='%23aaa69d' stroke-width='.9' stroke-linecap='round' fill='none'%3E%3Cpath d='M0-5V5M-4.3-2.5 4.3 2.5M-4.3 2.5 4.3-2.5'/%3E%3Cpath d='M-1.2-4 0-2.8 1.2-4M-1.2 4 0 2.8 1.2 4M-4.1-.9-2.4-1.4-2.9-3M4.1.9 2.4 1.4 2.9 3M-4.1.9-2.4 1.4-2.9 3M4.1-.9 2.4-1.4 2.9-3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
 }
 .back { display: flex; flex-direction: column; min-width: 0; }
 .mail { position: relative; height: 27mm; }
