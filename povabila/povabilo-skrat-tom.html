@@ -50,7 +50,11 @@ body {
   font-family: system-ui, sans-serif; font-size: 8pt; color: #9a9387;
 }
 .caption { margin: 0; text-align: center; font-family: var(--serif); font-style: italic; font-weight: 700; color: var(--navy); opacity: .75; font-size: 9.5pt; }
-.divider { background: #c2bfb8; margin: 18mm 0 4mm; }
+.divider { position: relative; background: #aaa69d; margin: 22mm 0 2mm; }
+.divider::before {
+  content: "DOPISNICA"; position: absolute; left: 50%; top: -3mm; transform: translate(-50%, -100%) rotate(180deg);
+  writing-mode: vertical-rl; font-family: var(--display); font-weight: 700; font-size: 5.2pt; letter-spacing: .35em; color: #8f8a80; white-space: nowrap;
+}
 .back { display: flex; flex-direction: column; min-width: 0; }
 .mail { position: relative; height: 27mm; }
 .stamp { position: absolute; right: 0; top: 0; width: 20mm; height: auto; }
